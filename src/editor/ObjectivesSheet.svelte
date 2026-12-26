@@ -11,7 +11,7 @@
 	<h2>Программное содержание</h2>
 	<IssueList issues={issuesAt(draft.issues, "objectives")} />
 	{#each draft.fields.objectives as _, i (i)}
-		{@const own = issuesAt(draft.issues, `objectives[${i}]`)}
+		{const own = $derived(issuesAt(draft.issues, `objectives[${i}]`))}
 		<div>
 			<div class="objective">
 				<span class="number">{i + 1}</span>
